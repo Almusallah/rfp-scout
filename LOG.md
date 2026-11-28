@@ -65,3 +65,6 @@
 
 ## 2026-11-20 — 7a89ec3cbe5ae698
 0 candidates; {'fit': 0, 'watch': 0, 'reject': 0}; failed sources: ['nac-sg-tenders', 'wkcda-tenders', 'biennial-foundation-open-calls', 'unesco-procurement']
+
+## 2026-11-28 — 0751e058fce9f6df
+3 candidates; {'fit': 0, 'watch': 0, 'reject': 3}; failed sources: ['nac-sg-tenders', 'wkcda-tenders', 'biennial-foundation-open-calls']
