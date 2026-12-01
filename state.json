@@ -1647,6 +1647,46 @@
       "eligibility": "",
       "why": "Historical notice from Tue, 23 Mar 2010 07:00:00 GMT. No current opening evidenced; stale event/competition or tender coverage. Classified from feed title and publication date; exact deadline not inferred.",
       "first_seen": "2026-11-28"
+    },
+    {
+      "title": "UNESCO: Intangible Cultural Heritage and Disaster Risk Reduction — Indonesia",
+      "url": "https://www.unesco.org/en/articles/call-proposals-mainstreaming-intangible-cultural-heritage-disaster-risk-reduction-indonesia",
+      "summary": "Call for Proposals: Mainstreaming of Intangible Cultural Heritage into Disaster Risk Reduction (Indonesia) fundsforNGOs",
+      "published": "Tue, 01 Dec 2026 06:43:07 GMT",
+      "publisher": "fundsforNGOs",
+      "id": "d8a03e100b6005d5",
+      "key": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdk5JZUxleWZpZ1VlN1Ytd0p0TFdCYlpvWExSV0dTQXNETVk4UjhZR0EwTGEwRzNadjFPcHdlUXBnTEozS2h3dEphc0xacnBKQmxEZGpqemNPbDJUSW44TmxkcnZLLXJzbXJUUU5Mc2V5QWFMME5rWUtESllETVZaV2JZdGY1a1dXU2hVRkNWODVlN1hPR3JVc1pvX1hWdEZYZHZoRUlnTGpUYlNrbXZqdm9oQ0R3UUJfVVlLWS1ERlozT1IwVnFfcUhyU05FbUlTN3VOVjhIMUJYd1lOclgwankycG3SAeQBQVVfeXFMTnZOSWVMZXlmaWdVZTdWLXdKdExXQmJab1hMUldHU0FzRE1ZOFI4WUdBMExhMEczWnYxT3B3ZVFwZ0xKM0tod3RKYXNMWnJwSkJsRGRqanpjT2wyVEluOE5sZHJ2Sy1yc21yVFFOTHNleUFhTDBOa1lLREpZRE1WWldiWXRmNWtXV1NoVUZDVjg1ZTdYT0dyVXNab19YVnRGWGR2aEVJZ0xqVGJTa212anZvaENEd1FCX1VZS1ktREZaM09SMFZxX3FIclNORW1JUzd1TlY4SDFCWHdZTnJYMGp5MnBt?oc=5",
+      "source": "gnews-cfp-sea",
+      "score": 13,
+      "verdict": "fit",
+      "issuer": "UNESCO Jakarta",
+      "country": "Indonesia",
+      "deadline": "2026-12-10",
+      "route": "partner-leads",
+      "scope": "Coordinate heritage workshops, two community pilots in Yogyakarta/Central Java and Aceh, a stakeholder workshop and public webinar over 10 months.",
+      "eligibility": "Indonesian registered organization required; partner with an Indonesian heritage/DRR specialist lead. Project leader needs 8 years relevant experience and multidisciplinary team. Officine Gap cultural coordination/documentation role and subcontract terms require confirmation.",
+      "why": "Official UNESCO page verifies cultural project management and community heritage scope, with deadline 10 December 2026 at 23:59 Jakarta. Local entity and DRR expertise require a qualified partner; this is a partnership fit, not a standalone bid.",
+      "first_seen": "2026-12-01"
+    },
+    {
+      "title": "Call for Proposals - ICH Creative Content Contest 2026 (Malaysia) - EXTENDED - UNESCO",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcVdJUWlYdHh0YmQxV1czNHB2MWhDWjFtdG5EOEpBM2ZHWVdoQUxaOGo3dFJ4TFJlSThtcXBrdEFEeDQ1MEJPcV9Cc3hCeTQ5QVVBYmpCZ0pZTUVHZGVYenNVOFp1bDJ6NFk1YzhVUDcxUW0xV2NnZm1aaldlRzE4TGpoUFF2ajgxdHJIa1dQTFI5ZjU0Q2NWeWJFZVNEMW1sN1dB?oc=5",
+      "summary": "Call for Proposals - ICH Creative Content Contest 2026 (Malaysia) - EXTENDED UNESCO",
+      "published": "Mon, 07 Sep 2026 16:40:54 GMT",
+      "publisher": "UNESCO",
+      "id": "ac707ef3ce074d7a",
+      "key": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcVdJUWlYdHh0YmQxV1czNHB2MWhDWjFtdG5EOEpBM2ZHWVdoQUxaOGo3dFJ4TFJlSThtcXBrdEFEeDQ1MEJPcV9Cc3hCeTQ5QVVBYmpCZ0pZTUVHZGVYenNVOFp1bDJ6NFk1YzhVUDcxUW0xV2NnZm1aaldlRzE4TGpoUFF2ajgxdHJIa1dQTFI5ZjU0Q2NWeWJFZVNEMW1sN1dB?oc=5",
+      "source": "gnews-cfp-sea",
+      "score": 10,
+      "verdict": "reject",
+      "issuer": "UNESCO Jakarta",
+      "country": "Malaysia",
+      "deadline": "2026-09-13",
+      "route": "",
+      "scope": "",
+      "eligibility": "",
+      "why": "Duplicate of closed ICH Creative Content Contest recorded as f06646a72b66d359 on 22 October; extended September deadline already verified. No new opportunity.",
+      "first_seen": "2026-12-01"
     }
   ],
   "seen": {
@@ -2369,14 +2409,30 @@
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxPODBLSHNTb3o5dWhJWHRfTVJ5SmlITHRaWmR3aF9tTk5pbjFMSVk0R1I3dFBaYlBJaXpXb2R5a1hVVEdfYVU2WGl2Tng2bFZlUW04Tmk0MmJUa3daVVl3R3lCWkZEOFJmN2dfWHVlcmsyR1YtYXBkb1ZvR21OWERrczZGSk9SQWg2cHlROGJqUE5BRFlfNEptTzlR?oc=5": {
       "t": "eb461772d2a892c4",
       "d": "2026-11-28"
+    },
+    "d8a03e100b6005d5": {
+      "t": "d8a03e100b6005d5",
+      "d": "2026-12-01"
+    },
+    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdk5JZUxleWZpZ1VlN1Ytd0p0TFdCYlpvWExSV0dTQXNETVk4UjhZR0EwTGEwRzNadjFPcHdlUXBnTEozS2h3dEphc0xacnBKQmxEZGpqemNPbDJUSW44TmxkcnZLLXJzbXJUUU5Mc2V5QWFMME5rWUtESllETVZaV2JZdGY1a1dXU2hVRkNWODVlN1hPR3JVc1pvX1hWdEZYZHZoRUlnTGpUYlNrbXZqdm9oQ0R3UUJfVVlLWS1ERlozT1IwVnFfcUhyU05FbUlTN3VOVjhIMUJYd1lOclgwankycG3SAeQBQVVfeXFMTnZOSWVMZXlmaWdVZTdWLXdKdExXQmJab1hMUldHU0FzRE1ZOFI4WUdBMExhMEczWnYxT3B3ZVFwZ0xKM0tod3RKYXNMWnJwSkJsRGRqanpjT2wyVEluOE5sZHJ2Sy1yc21yVFFOTHNleUFhTDBOa1lLREpZRE1WWldiWXRmNWtXV1NoVUZDVjg1ZTdYT0dyVXNab19YVnRGWGR2aEVJZ0xqVGJTa212anZvaENEd1FCX1VZS1ktREZaM09SMFZxX3FIclNORW1JUzd1TlY4SDFCWHdZTnJYMGp5MnBt?oc=5": {
+      "t": "d8a03e100b6005d5",
+      "d": "2026-12-01"
+    },
+    "ac707ef3ce074d7a": {
+      "t": "ac707ef3ce074d7a",
+      "d": "2026-12-01"
+    },
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcVdJUWlYdHh0YmQxV1czNHB2MWhDWjFtdG5EOEpBM2ZHWVdoQUxaOGo3dFJ4TFJlSThtcXBrdEFEeDQ1MEJPcV9Cc3hCeTQ5QVVBYmpCZ0pZTUVHZGVYenNVOFp1bDJ6NFk1YzhVUDcxUW0xV2NnZm1aaldlRzE4TGpoUFF2ajgxdHJIa1dQTFI5ZjU0Q2NWeWJFZVNEMW1sN1dB?oc=5": {
+      "t": "ac707ef3ce074d7a",
+      "d": "2026-12-01"
     }
   },
   "last_run": {
-    "date": "2026-11-28",
+    "date": "2026-12-01",
     "added": {
-      "fit": 0,
+      "fit": 1,
       "watch": 0,
-      "reject": 3
+      "reject": 1
     }
   }
 }
