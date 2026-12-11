@@ -71,3 +71,6 @@
 
 ## 2026-12-01 — c07df47142b1166f
 2 candidates; {'fit': 1, 'watch': 0, 'reject': 1}; failed sources: ['gnews-cultural-institutes-sea', 'nac-sg-tenders', 'wkcda-tenders', 'biennial-foundation-open-calls']
+
+## 2026-12-11 — 400f4e5f043d379d
+2 candidates; {'fit': 0, 'watch': 0, 'reject': 2}; failed sources: ['nac-sg-tenders', 'wkcda-tenders', 'biennial-foundation-open-calls']

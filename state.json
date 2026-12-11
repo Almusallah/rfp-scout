@@ -1687,6 +1687,46 @@
       "eligibility": "",
       "why": "Duplicate of closed ICH Creative Content Contest recorded as f06646a72b66d359 on 22 October; extended September deadline already verified. No new opportunity.",
       "first_seen": "2026-12-01"
+    },
+    {
+      "title": "Call for proposals of the Seoul Biennale of Architecture and Urbanism 2021 is open! - World Architecture Community",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUVpxeUJ3b2doV0hfQVU4Wko1bjNGbDNSZGduSEJHbWNfUWt0eXFFeUYxa3lFTkhoc25LMmZuUzI1VnFscEtNdG5PNjhNVUduZk1HNmlHN2tJb1dXaWFGb1U1NEZMU2d0N01DUjlZQVZZSHRRQ0thX3BUVFF2Y1JybW5LZ1hUTDVnZ25aNzhWWEE2bHppYkNweWZnVWs2QnFMbG81dkFCMWZ0YW5INC1mRmdfZ2FLeUhVSDY4QzJMMGc1ZFB6SS1hZjlpaUpSZkhBQ0oxVGdQRDBUUQ?oc=5",
+      "summary": "Call for proposals of the Seoul Biennale of Architecture and Urbanism 2021 is open! World Architecture Community",
+      "published": "Wed, 10 Jun 2020 07:00:00 GMT",
+      "publisher": "World Architecture Community",
+      "id": "a66947227c0d7f3e",
+      "key": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUVpxeUJ3b2doV0hfQVU4Wko1bjNGbDNSZGduSEJHbWNfUWt0eXFFeUYxa3lFTkhoc25LMmZuUzI1VnFscEtNdG5PNjhNVUduZk1HNmlHN2tJb1dXaWFGb1U1NEZMU2d0N01DUjlZQVZZSHRRQ0thX3BUVFF2Y1JybW5LZ1hUTDVnZ25aNzhWWEE2bHppYkNweWZnVWs2QnFMbG81dkFCMWZ0YW5INC1mRmdfZ2FLeUhVSDY4QzJMMGc1ZFB6SS1hZjlpaUpSZkhBQ0oxVGdQRDBUUQ?oc=5",
+      "source": "gnews-cfp-sea",
+      "score": 13,
+      "verdict": "reject",
+      "issuer": "",
+      "country": "",
+      "deadline": "",
+      "route": "",
+      "scope": "",
+      "eligibility": "",
+      "why": "Historical 2020 announcement for the 2021 Seoul Biennale, not a current opening. Title and feed publication date sufficient; deadline not inferred.",
+      "first_seen": "2026-12-11"
+    },
+    {
+      "title": "Open Call: National Library Creative Residency (Singapore) - fundsforNGOs - Grants and Resources for Sustainability",
+      "url": "https://www2.fundsforngos.org/arts-culture-2/open-call-national-library-creative-residency-singapore/",
+      "summary": "Open Call: National Library Creative Residency (Singapore) fundsforNGOs - Grants and Resources for Sustainability",
+      "published": "Fri, 29 May 2026 07:00:00 GMT",
+      "publisher": "fundsforNGOs - Grants and Resources for Sustainability",
+      "id": "d413648987e9657f",
+      "key": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNU1Xd2d6TDZUYUNFV0g1N05Td012TmlFY1JXa2hiX2VPb1V1MzNGLXNDT2JlWXIxSm01T0R3eTdVQmxCaTJrWG40M0hqMDNZVzA4enFSOVBydERXR2l0X2VvOTl6WFBzM3RWYm5xbW5LMmtxbEdPM1hLUEU0QkxDNjBkdTBwWlh5VjZ2bHlNNnBPTG1JUzVSUmRaczJzZWlOVmlF0gGoAUFVX3lxTE4wNjMtX0xYbmZ3SGFDUjRad1pfd0t3OGZaWWdLVG9MWFNhZUxGSkJuMDhOam1Dd2pZSWhlQkUyTGZIa0NXeS15Z0lNUG41WEpKTEdHSHVOWlNydHpDV0xjNFBsSzRacjd5TGduZVpDcUh1VDBfQjV1WHNjSkJMc0x6TnRPYWZIT0wwQnBIak04ekZXMjB3cFNXUkU1dEExeFNuZWlEX1p1WA?oc=5",
+      "source": "gnews-cfp-sea",
+      "score": 10,
+      "verdict": "reject",
+      "issuer": "",
+      "country": "Singapore",
+      "deadline": "2026-05-29",
+      "route": "",
+      "scope": "",
+      "eligibility": "",
+      "why": "Matching publisher notice reports deadline 29 May 2026, more than 14 days past. Closed residency call; no current reopening evidenced. Deadline from secondary publisher search result, not independently verified with NLB.",
+      "first_seen": "2026-12-11"
     }
   ],
   "seen": {
@@ -2425,14 +2465,30 @@
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcVdJUWlYdHh0YmQxV1czNHB2MWhDWjFtdG5EOEpBM2ZHWVdoQUxaOGo3dFJ4TFJlSThtcXBrdEFEeDQ1MEJPcV9Cc3hCeTQ5QVVBYmpCZ0pZTUVHZGVYenNVOFp1bDJ6NFk1YzhVUDcxUW0xV2NnZm1aaldlRzE4TGpoUFF2ajgxdHJIa1dQTFI5ZjU0Q2NWeWJFZVNEMW1sN1dB?oc=5": {
       "t": "ac707ef3ce074d7a",
       "d": "2026-12-01"
+    },
+    "a66947227c0d7f3e": {
+      "t": "a66947227c0d7f3e",
+      "d": "2026-12-11"
+    },
+    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUVpxeUJ3b2doV0hfQVU4Wko1bjNGbDNSZGduSEJHbWNfUWt0eXFFeUYxa3lFTkhoc25LMmZuUzI1VnFscEtNdG5PNjhNVUduZk1HNmlHN2tJb1dXaWFGb1U1NEZMU2d0N01DUjlZQVZZSHRRQ0thX3BUVFF2Y1JybW5LZ1hUTDVnZ25aNzhWWEE2bHppYkNweWZnVWs2QnFMbG81dkFCMWZ0YW5INC1mRmdfZ2FLeUhVSDY4QzJMMGc1ZFB6SS1hZjlpaUpSZkhBQ0oxVGdQRDBUUQ?oc=5": {
+      "t": "a66947227c0d7f3e",
+      "d": "2026-12-11"
+    },
+    "d413648987e9657f": {
+      "t": "d413648987e9657f",
+      "d": "2026-12-11"
+    },
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNU1Xd2d6TDZUYUNFV0g1N05Td012TmlFY1JXa2hiX2VPb1V1MzNGLXNDT2JlWXIxSm01T0R3eTdVQmxCaTJrWG40M0hqMDNZVzA4enFSOVBydERXR2l0X2VvOTl6WFBzM3RWYm5xbW5LMmtxbEdPM1hLUEU0QkxDNjBkdTBwWlh5VjZ2bHlNNnBPTG1JUzVSUmRaczJzZWlOVmlF0gGoAUFVX3lxTE4wNjMtX0xYbmZ3SGFDUjRad1pfd0t3OGZaWWdLVG9MWFNhZUxGSkJuMDhOam1Dd2pZSWhlQkUyTGZIa0NXeS15Z0lNUG41WEpKTEdHSHVOWlNydHpDV0xjNFBsSzRacjd5TGduZVpDcUh1VDBfQjV1WHNjSkJMc0x6TnRPYWZIT0wwQnBIak04ekZXMjB3cFNXUkU1dEExeFNuZWlEX1p1WA?oc=5": {
+      "t": "d413648987e9657f",
+      "d": "2026-12-11"
     }
   },
   "last_run": {
-    "date": "2026-12-01",
+    "date": "2026-12-11",
     "added": {
-      "fit": 1,
+      "fit": 0,
       "watch": 0,
-      "reject": 1
+      "reject": 2
     }
   }
 }
