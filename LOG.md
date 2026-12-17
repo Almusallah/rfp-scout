@@ -77,3 +77,6 @@
 
 ## 2026-12-15 — bd88c6efa5511648
 0 candidates; {'fit': 0, 'watch': 0, 'reject': 0}; failed sources: ['gnews-cfp-sea', 'gnews-acdf', 'gnews-unesco-sea', 'nac-sg-tenders', 'wkcda-tenders', 'biennial-foundation-open-calls']
+
+## 2026-12-17 — d3fb142463f6250c
+0 candidates; {'fit': 0, 'watch': 0, 'reject': 0}; failed sources: ['gnews-museum-procurement-gulf-asia', 'nac-sg-tenders', 'wkcda-tenders', 'biennial-foundation-open-calls', 'unesco-procurement']
